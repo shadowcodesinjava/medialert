@@ -1,0 +1,13 @@
+# Separate light/dark sections keep Streamlit's automatic light/dark switching.
+[theme.light]
+primaryColor = "#2a78d6"
+
+[theme.dark]
+primaryColor = "#3987e5"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
