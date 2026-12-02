@@ -103,3 +103,4 @@ Python · Streamlit · scikit-learn · XGBoost · SHAP · Plotly · pandas · Nu
 - The models capture associations, not causes. What-if results show how the model responds, not guaranteed
   clinical outcomes.
 - The alert-tier cut-offs are illustrative and have not been clinically validated.
+
